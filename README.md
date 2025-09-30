@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./assets/bg.jpeg" alt="Banner" width="100%" />
+</p>
+
+
 # 👋 Hi, I'm Ansgar
 
 I'm a developer focused on building robust educational and productivity apps — from typing trainers to real-time race dashboards. I love clean architecture, secure backends, and minimalist UI logic.
