@@ -22,4 +22,3 @@ I'm a developer focused on building robust educational and productivity apps —
 
 You can reach me via [GitHub Discussions](https://github.com/AnsgarSeifert/AnsgarSeifert/discussions) or [LinkedIn](#).
 
-![Banner](./assets/banner.png)
