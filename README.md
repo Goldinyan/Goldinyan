@@ -1,17 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Ansgar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-<!--
-**Goldinyan/Goldinyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focused on building robust educational and productivity apps — from typing trainers to real-time race dashboards. I love clean architecture, secure backends, and minimalist UI logic.
 
-Here are some ideas to get you started:
+## 🔧 Projects
 
+- 🏎️ [RaceVitals](https://github.com/AnsgarSeifert/RaceVitals) — iOS app for analyzing motorsport performance
+- 🧒 [Coding Kids Admin](https://github.com/AnsgarSeifert/codingkids-admin) — event management dashboard for coding workshops
 
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Interests
+
+- SwiftUI, React, TypeScript
+- Firebase, Git workflows, backend security
+- Academic writing & Baroque poetry analysis
+
+## 📫 Contact
+
+You can reach me via [GitHub Discussions](https://github.com/AnsgarSeifert/AnsgarSeifert/discussions) or [LinkedIn](#).
+
+![Banner](./assets/banner.png)
