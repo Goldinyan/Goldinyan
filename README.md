@@ -1,20 +1,17 @@
-# 👋 Hi, I'm Ansgar
+# Hi, I'm Ansgar
 
-I'm a developer focused on building robust educational and productivity apps — from typing trainers to real-time race dashboards. I love clean architecture, secure backends, and nice minimalist UI logic.
-
+I work on small software projects with a focus on clear structure and practical use. Most of my work involves simple tools, learning apps, and data‑driven interfaces.
 
 ## Projects
+- **RaceVitals** — an iOS app for basic motorsport telemetry and straightforward performance insights  
+- **Coding Kids Admin** — a lightweight dashboard for organizing workshop events
 
-- [RaceVitals](https://github.com/AnsgarSeifert/RaceVitals) — iOS app for analyzing motorsport performance
-- [Coding Kids Admin](https://github.com/AnsgarSeifert/codingkids-admin) — event management dashboard for coding workshops
+## Tech
+Swift, TypeScript, Go, C, Firebase, SDL
 
-## Interests
-
-- SwiftUI, React, TypeScript
-- Firebase, Git workflows, backend security
-- Academic writing & Baroque poetry analysis
+## Other interests
+Academic writing, structured research, Greek mythology, and early modern literature
 
 ## Contact
-
-You can reach me via [GitHub Discussions](https://github.com/AnsgarSeifert/AnsgarSeifert/discussions) or [LinkedIn](#).
+GitHub Discussions or LinkedIn.
 
